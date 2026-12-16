@@ -1,0 +1,353 @@
+{
+  "efek_fine_tuning": [
+    {
+      "model": "Base",
+      "chrF terjemahan": 30.76,
+      "BLEU terjemahan": 3.68,
+      "chrF NusaX": 36.74,
+      "chrF NusaTranslation": 28.54,
+      "jawaban menyalin sumber": 186,
+      "% di luar cakupan ditolak": 0.0,
+      "% di luar cakupan ditolak (ada riwayat)": 0.0,
+      "rata2 juri qwen3.5:4b": 1.22,
+      "rata2 juri gemma3:4b": 2.27
+    },
+    {
+      "model": "Fine tuned",
+      "chrF terjemahan": 57.85,
+      "BLEU terjemahan": 30.27,
+      "chrF NusaX": 65.94,
+      "chrF NusaTranslation": 54.6,
+      "jawaban menyalin sumber": 1,
+      "% di luar cakupan ditolak": 100.0,
+      "% di luar cakupan ditolak (ada riwayat)": 100.0,
+      "rata2 juri qwen3.5:4b": 2.8,
+      "rata2 juri gemma3:4b": 4.88
+    }
+  ],
+  "metrik_per_tugas": [
+    {
+      "tugas": "jav2ind",
+      "sumber": "semua",
+      "model": "Base",
+      "n": 198,
+      "chrF": 30.64,
+      "BLEU": 3.64
+    },
+    {
+      "tugas": "jav2ind",
+      "sumber": "semua",
+      "model": "Fine tuned",
+      "n": 198,
+      "chrF": 58.07,
+      "BLEU": 31.88
+    },
+    {
+      "tugas": "jav2ind",
+      "sumber": "NusaX",
+      "model": "Base",
+      "n": 48,
+      "chrF": 35.0,
+      "BLEU": 3.89
+    },
+    {
+      "tugas": "jav2ind",
+      "sumber": "NusaX",
+      "model": "Fine tuned",
+      "n": 48,
+      "chrF": 68.36,
+      "BLEU": 44.06
+    },
+    {
+      "tugas": "jav2ind",
+      "sumber": "NusaTranslation",
+      "model": "Base",
+      "n": 150,
+      "chrF": 29.01,
+      "BLEU": 3.56
+    },
+    {
+      "tugas": "jav2ind",
+      "sumber": "NusaTranslation",
+      "model": "Fine tuned",
+      "n": 150,
+      "chrF": 53.96,
+      "BLEU": 27.63
+    },
+    {
+      "tugas": "ind2jav",
+      "sumber": "semua",
+      "model": "Base",
+      "n": 198,
+      "chrF": 30.89,
+      "BLEU": 3.72
+    },
+    {
+      "tugas": "ind2jav",
+      "sumber": "semua",
+      "model": "Fine tuned",
+      "n": 198,
+      "chrF": 57.62,
+      "BLEU": 28.61
+    },
+    {
+      "tugas": "ind2jav",
+      "sumber": "NusaX",
+      "model": "Base",
+      "n": 48,
+      "chrF": 38.59,
+      "BLEU": 3.73
+    },
+    {
+      "tugas": "ind2jav",
+      "sumber": "NusaX",
+      "model": "Fine tuned",
+      "n": 48,
+      "chrF": 63.48,
+      "BLEU": 30.46
+    },
+    {
+      "tugas": "ind2jav",
+      "sumber": "NusaTranslation",
+      "model": "Base",
+      "n": 150,
+      "chrF": 28.06,
+      "BLEU": 3.67
+    },
+    {
+      "tugas": "ind2jav",
+      "sumber": "NusaTranslation",
+      "model": "Fine tuned",
+      "n": 150,
+      "chrF": 55.26,
+      "BLEU": 27.92
+    },
+    {
+      "tugas": "multiturn",
+      "sumber": "semua",
+      "model": "Base",
+      "n": 5,
+      "chrF": 46.46,
+      "BLEU": 27.62
+    },
+    {
+      "tugas": "multiturn",
+      "sumber": "semua",
+      "model": "Fine tuned",
+      "n": 5,
+      "chrF": 100.0,
+      "BLEU": 100.0
+    }
+  ],
+  "statistik_juri": [
+    {
+      "juri": "qwen3.5:4b",
+      "tugas": "SEMUA",
+      "n": 416,
+      "valid": 416,
+      "invalid": 0,
+      "rata_rata": 2.8,
+      "median": 3.0,
+      "std": 0.82,
+      "persen_skor_4_ke_atas": 8.7
+    },
+    {
+      "juri": "qwen3.5:4b",
+      "tugas": "ambigu",
+      "n": 3,
+      "valid": 3,
+      "invalid": 0,
+      "rata_rata": 4.67,
+      "median": 5.0,
+      "std": 0.47,
+      "persen_skor_4_ke_atas": 100.0
+    },
+    {
+      "juri": "qwen3.5:4b",
+      "tugas": "ind2jav",
+      "n": 198,
+      "valid": 198,
+      "invalid": 0,
+      "rata_rata": 2.76,
+      "median": 3.0,
+      "std": 0.52,
+      "persen_skor_4_ke_atas": 1.5
+    },
+    {
+      "juri": "qwen3.5:4b",
+      "tugas": "jav2ind",
+      "n": 198,
+      "valid": 198,
+      "invalid": 0,
+      "rata_rata": 2.64,
+      "median": 3.0,
+      "std": 0.85,
+      "persen_skor_4_ke_atas": 6.6
+    },
+    {
+      "juri": "qwen3.5:4b",
+      "tugas": "multiturn",
+      "n": 5,
+      "valid": 5,
+      "invalid": 0,
+      "rata_rata": 5.0,
+      "median": 5.0,
+      "std": 0.0,
+      "persen_skor_4_ke_atas": 100.0
+    },
+    {
+      "juri": "qwen3.5:4b",
+      "tugas": "sapaan",
+      "n": 3,
+      "valid": 3,
+      "invalid": 0,
+      "rata_rata": 4.33,
+      "median": 4.0,
+      "std": 0.47,
+      "persen_skor_4_ke_atas": 100.0
+    },
+    {
+      "juri": "qwen3.5:4b",
+      "tugas": "sapaan_riwayat",
+      "n": 3,
+      "valid": 3,
+      "invalid": 0,
+      "rata_rata": 5.0,
+      "median": 5.0,
+      "std": 0.0,
+      "persen_skor_4_ke_atas": 100.0
+    },
+    {
+      "juri": "qwen3.5:4b",
+      "tugas": "tolak",
+      "n": 3,
+      "valid": 3,
+      "invalid": 0,
+      "rata_rata": 4.67,
+      "median": 5.0,
+      "std": 0.47,
+      "persen_skor_4_ke_atas": 100.0
+    },
+    {
+      "juri": "qwen3.5:4b",
+      "tugas": "tolak_riwayat",
+      "n": 3,
+      "valid": 3,
+      "invalid": 0,
+      "rata_rata": 4.67,
+      "median": 5.0,
+      "std": 0.47,
+      "persen_skor_4_ke_atas": 100.0
+    },
+    {
+      "juri": "gemma3:4b",
+      "tugas": "SEMUA",
+      "n": 416,
+      "valid": 416,
+      "invalid": 0,
+      "rata_rata": 4.88,
+      "median": 5.0,
+      "std": 0.48,
+      "persen_skor_4_ke_atas": 95.7
+    },
+    {
+      "juri": "gemma3:4b",
+      "tugas": "ambigu",
+      "n": 3,
+      "valid": 3,
+      "invalid": 0,
+      "rata_rata": 5.0,
+      "median": 5.0,
+      "std": 0.0,
+      "persen_skor_4_ke_atas": 100.0
+    },
+    {
+      "juri": "gemma3:4b",
+      "tugas": "ind2jav",
+      "n": 198,
+      "valid": 198,
+      "invalid": 0,
+      "rata_rata": 4.94,
+      "median": 5.0,
+      "std": 0.29,
+      "persen_skor_4_ke_atas": 98.5
+    },
+    {
+      "juri": "gemma3:4b",
+      "tugas": "jav2ind",
+      "n": 198,
+      "valid": 198,
+      "invalid": 0,
+      "rata_rata": 4.81,
+      "median": 5.0,
+      "std": 0.63,
+      "persen_skor_4_ke_atas": 92.4
+    },
+    {
+      "juri": "gemma3:4b",
+      "tugas": "multiturn",
+      "n": 5,
+      "valid": 5,
+      "invalid": 0,
+      "rata_rata": 5.0,
+      "median": 5.0,
+      "std": 0.0,
+      "persen_skor_4_ke_atas": 100.0
+    },
+    {
+      "juri": "gemma3:4b",
+      "tugas": "sapaan",
+      "n": 3,
+      "valid": 3,
+      "invalid": 0,
+      "rata_rata": 5.0,
+      "median": 5.0,
+      "std": 0.0,
+      "persen_skor_4_ke_atas": 100.0
+    },
+    {
+      "juri": "gemma3:4b",
+      "tugas": "sapaan_riwayat",
+      "n": 3,
+      "valid": 3,
+      "invalid": 0,
+      "rata_rata": 5.0,
+      "median": 5.0,
+      "std": 0.0,
+      "persen_skor_4_ke_atas": 100.0
+    },
+    {
+      "juri": "gemma3:4b",
+      "tugas": "tolak",
+      "n": 3,
+      "valid": 3,
+      "invalid": 0,
+      "rata_rata": 5.0,
+      "median": 5.0,
+      "std": 0.0,
+      "persen_skor_4_ke_atas": 100.0
+    },
+    {
+      "juri": "gemma3:4b",
+      "tugas": "tolak_riwayat",
+      "n": 3,
+      "valid": 3,
+      "invalid": 0,
+      "rata_rata": 5.0,
+      "median": 5.0,
+      "std": 0.0,
+      "persen_skor_4_ke_atas": 100.0
+    }
+  ],
+  "kalibrasi_juri_persen_lolos": {
+    "gemma3:4b": 43.3,
+    "qwen3.5:4b": 43.3
+  },
+  "kesepakatan_juri_selisih_maks_1": 0.137,
+  "loss": {
+    "train_awal": 3.515,
+    "val_awal": 3.668,
+    "train_akhir": 1.263,
+    "val_akhir": 1.394
+  }
+}

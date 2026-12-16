@@ -1,0 +1,15 @@
+Projek UAS Pembelajaran Mendalam
+Kelompok : Hihu
+Kelas    : A
+Anggota  : Edward Christian Imanuel Tambunan (240712822), Samuel Viva Gracia (240712828),
+           Viriya Anatta Djasawibawa (240712836), Rhiquelshen Charolim (240712846),
+           Andreas Dwitara Sidabariba (240712850)
+
+Link GitHub          : https://github.com/edwardchristi4n/Projek_UAS_PM_A_hihu
+Link Dataset         : https://github.com/edwardchristi4n/Projek_UAS_PM_A_hihu/blob/main/dataset/dataset_jawa_indonesia.json
+Link Streamlit Cloud : ISI_SETELAH_DEPLOY (https://....streamlit.app)
+Link Model (HF Hub)  : https://huggingface.co/gallienKrugger/qwen3-0.6b-jawa-indonesia
+
+Sumber data asli (diolah menjadi dataset di atas):
+- NusaX MT        : https://github.com/IndoNLP/nusax/tree/main/datasets/mt
+- NusaTranslation : https://github.com/IndoNLP/nusa-writes/tree/main/data

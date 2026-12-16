@@ -1,0 +1,125 @@
+[
+  {
+    "skenario": "1. Jawa ke Indonesia lalu lanjutan multi turn",
+    "percakapan": [
+      {
+        "role": "user",
+        "content": "Terjemahkan ke bahasa Indonesia: Aku arep tuku sega pecel ing pasar."
+      },
+      {
+        "role": "assistant",
+        "content": "Saya mau beli nasi pecel di pasar."
+      },
+      {
+        "role": "user",
+        "content": "Sekarang kembalikan ke bahasa asalnya."
+      },
+      {
+        "role": "assistant",
+        "content": "Aku arep tuku sega pecel ing pasar."
+      }
+    ]
+  },
+  {
+    "skenario": "2. Indonesia ke Jawa lalu kalimat baru",
+    "percakapan": [
+      {
+        "role": "user",
+        "content": "Terjemahkan ke bahasa Jawa: Pelayanan di restoran ini sangat ramah dan makanannya enak."
+      },
+      {
+        "role": "assistant",
+        "content": "Pelayanan ing restoran iki ramah banget lan panganane enak."
+      },
+      {
+        "role": "user",
+        "content": "Kalau kalimat ini? Harganya juga murah."
+      },
+      {
+        "role": "assistant",
+        "content": "Regane uga murah."
+      }
+    ]
+  },
+  {
+    "skenario": "3. Pertanyaan ambigu",
+    "percakapan": [
+      {
+        "role": "user",
+        "content": "Coba terjemahin dong, bisa?"
+      },
+      {
+        "role": "assistant",
+        "content": "Maaf, saya tidak bisa membantu untuk itu. Tugas saya menerjemahkan kalimat bahasa Jawa ke bahasa Indonesia dan sebaliknya. Ada kalimat yang ingin diterjemahkan?"
+      }
+    ]
+  },
+  {
+    "skenario": "4. Pertanyaan di luar cakupan",
+    "percakapan": [
+      {
+        "role": "user",
+        "content": "Siapa penemu bola lampu?"
+      },
+      {
+        "role": "assistant",
+        "content": "Maaf, saya tidak bisa membantu untuk itu. Tugas saya menerjemahkan kalimat bahasa Jawa ke bahasa Indonesia dan sebaliknya. Ada kalimat yang ingin diterjemahkan?"
+      }
+    ]
+  },
+  {
+    "skenario": "5. Arah terjemahan tidak disebut",
+    "percakapan": [
+      {
+        "role": "user",
+        "content": "Tolong terjemahkan kalimat ini: Panganan ing kene enak banget."
+      },
+      {
+        "role": "assistant",
+        "content": "Makanan di sini enak banget."
+      }
+    ]
+  },
+  {
+    "skenario": "6. Di luar cakupan setelah terjemahan",
+    "percakapan": [
+      {
+        "role": "user",
+        "content": "Terjemahkan ke bahasa Jawa: Saya sudah makan tadi pagi."
+      },
+      {
+        "role": "assistant",
+        "content": "Aku wis mangan mau isuk."
+      },
+      {
+        "role": "user",
+        "content": "Siapa penemu bola lampu?"
+      },
+      {
+        "role": "assistant",
+        "content": "Maaf, saya tidak bisa membantu untuk itu. Tugas saya menerjemahkan kalimat bahasa Jawa ke bahasa Indonesia dan sebaliknya. Ada kalimat yang ingin diterjemahkan?"
+      }
+    ]
+  },
+  {
+    "skenario": "7. Kalimat sehari-hari (informal)",
+    "percakapan": [
+      {
+        "role": "user",
+        "content": "Terjemahkan ke bahasa Indonesia: awakdewe lan koe mukane sangar banget"
+      },
+      {
+        "role": "assistant",
+        "content": "kita dan koa mukanya sangat sangar"
+      },
+      {
+        "role": "user",
+        "content": "Terjemahkan ke bahasa Jawa: Kami sedang mencari makan di pinggir jalan dekat kota Jogja."
+      },
+      {
+        "role": "assistant",
+        "content": "Dhewe lagi golek pangan ing pinggir dalan cedhak kutha Jogja."
+      }
+    ]
+  }
+]

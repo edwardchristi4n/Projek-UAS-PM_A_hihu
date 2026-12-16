@@ -1,0 +1,13 @@
+# Lingkungan
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.env
+.streamlit/secrets.toml
+
+# Model gabungan 1,2 GB (melebihi batas GitHub, disimpan di Hugging Face Hub)
+models/model_merged/
+
+# Log dan arsip lokal
+hasil_run_notebook/ollama.log
+_arsip_lama/

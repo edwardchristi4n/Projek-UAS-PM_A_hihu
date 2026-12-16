@@ -1,0 +1,17 @@
+# Dependensi aplikasi Streamlit untuk DEPLOY di Streamlit Community Cloud.
+# Streamlit Cloud membaca file ini otomatis karena satu folder dengan MainStreamlit_A_Hihu.py.
+# Untuk uji lokal tidak perlu file ini: cukup `pip install -r requirements.txt` di folder proyek.
+#
+# Server Streamlit Cloud tidak punya GPU, jadi torch diambil dari indeks versi CPU PyTorch
+# (ukurannya jauh lebih kecil daripada versi CUDA dari PyPI, sehingga build lebih cepat dan hemat memori).
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+
+# Versi transformers dan peft dikunci sama dengan notebook agar model dan file .h5 terbaca identik
+transformers==5.27.0
+peft==0.22.0
+accelerate          # low_cpu_mem_usage saat memuat model
+safetensors         # format bobot model di Hugging Face Hub
+huggingface_hub     # mengunduh model gallienKrugger/qwen3-0.6b-jawa-indonesia
+h5py                # cadangan: membaca bobot LoRA dari models/MODEL_LLM_CHAT_Hihu.h5
+streamlit>=1.50     # antarmuka chat (st.chat_message, st.chat_input)

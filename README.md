@@ -11,7 +11,7 @@ Projek UAS Pembelajaran Mendalam, Informatika UAJY, Gasal 2026/2027
 | Rhiquelshen Charolim | 240712846 | (isi peran) |
 | Andreas Dwitara Sidabariba | 240712850 | (isi peran) |
 
-🔗 **Demo Streamlit:** (isi link `https://....streamlit.app` setelah deploy)
+🔗 **Demo Streamlit:** https://projek-uas-pm-a-hihu.streamlit.app/
 💻 **Repository:** https://github.com/edwardchristi4n/Projek_UAS_PM_A_hihu
 🤗 **Model:** https://huggingface.co/gallienKrugger/qwen3-0.6b-jawa-indonesia
 📄 **Dataset:** [`dataset/dataset_jawa_indonesia.json`](dataset/dataset_jawa_indonesia.json) (link raw: https://raw.githubusercontent.com/edwardchristi4n/Projek_UAS_PM_A_hihu/main/dataset/dataset_jawa_indonesia.json)

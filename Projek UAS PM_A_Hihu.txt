@@ -7,7 +7,7 @@ Anggota  : Edward Christian Imanuel Tambunan (240712822), Samuel Viva Gracia (24
 
 Link GitHub          : https://github.com/edwardchristi4n/Projek_UAS_PM_A_hihu
 Link Dataset         : https://github.com/edwardchristi4n/Projek_UAS_PM_A_hihu/blob/main/dataset/dataset_jawa_indonesia.json
-Link Streamlit Cloud : ISI_SETELAH_DEPLOY (https://....streamlit.app)
+Link Streamlit Cloud : https://projek-uas-pm-a-hihu.streamlit.app/
 Link Model (HF Hub)  : https://huggingface.co/gallienKrugger/qwen3-0.6b-jawa-indonesia
 
 Sumber data asli (diolah menjadi dataset di atas):

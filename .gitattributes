@@ -1,0 +1,14 @@
+# Data dan model disimpan apa adanya (tanpa konversi akhir baris LF <-> CRLF oleh Git di Windows).
+# Tanpa ini, `git clone` di Windows (core.autocrlf=true) mengubah isi CSV sehingga cek SHA256 di notebook gagal.
+*.csv     -text
+*.json    -text
+*.jsonl   -text
+*.h5      binary
+*.safetensors binary
+*.png     binary
+*.pdf     binary
+# Kode dan dokumen teks memakai LF di repository
+*.py      text eol=lf
+*.ipynb   text eol=lf
+*.md      text eol=lf
+*.txt     text eol=lf

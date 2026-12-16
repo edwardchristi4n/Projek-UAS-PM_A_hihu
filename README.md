@@ -170,7 +170,20 @@ Karena itu kesimpulan utama diambil dari chrF dan BLEU sebagai pembanding objekt
    File ini sudah memasang **PyTorch versi GPU (CUDA 13.2)** dari server PyTorch. Pastikan driver NVIDIA mendukungnya
    (`nvidia-smi`, kolom "CUDA Version" ≥ 13.2). Cek dengan
    `python -c "import torch; print(torch.__version__, torch.cuda.is_available())"`, hasilnya harus `2.15.0+cu132 True`.
-2. Pasang Ollama dari https://ollama.com/download (untuk juri), lalu `hf auth login` sekali (token akses write).
+2. **Pasang Ollama dan unduh model juri** (wajib untuk Bagian 5, evaluasi oleh LLM juri):
+   - Unduh dan pasang Ollama dari https://ollama.com/download (Windows/macOS: installer, Linux:
+     `curl -fsSL https://ollama.com/install.sh | sh`).
+   - Pastikan Ollama berjalan (aplikasi Ollama terbuka, atau jalankan `ollama serve` di terminal terpisah), lalu cek
+     dengan `ollama --version`.
+   - Unduh kedua model juri (masing-masing sekitar 3,4 GB):
+     ```bash
+     ollama pull qwen3.5:4b
+     ollama pull gemma3:4b
+     ollama list
+     ```
+     `ollama list` harus menampilkan `qwen3.5:4b` dan `gemma3:4b`. Notebook juga mencoba menyalakan Ollama dan mengunduh
+     model yang belum ada secara otomatis (Bagian 5.3), tetapi mengunduh lebih dulu lebih aman dan cepat.
+   - (Opsional) `hf auth login` dengan token akses write, hanya jika ingin menjalankan unggahan ke Hugging Face (Bagian 9).
 3. Buka `notebook/Notebook_LLM_CHAT_A_Hihu.ipynb`. **Kalau file di `dataset/` belum lengkap**, hapus tanda `#` di sel paling
    atas lalu jalankan sel itu sekali. Sel ini mengunduh NusaX dan NusaTranslation ke `dataset/raw/` dan dataset JSON dari
    repository ini ke `dataset/` (hanya file yang belum ada). Kelengkapannya dicek otomatis (SHA256 tiap CSV di Bagian 0.1,

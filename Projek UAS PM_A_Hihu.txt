@@ -13,3 +13,10 @@ Link Model (HF Hub)  : https://huggingface.co/gallienKrugger/qwen3-0.6b-jawa-ind
 Sumber data asli (diolah menjadi dataset di atas):
 - NusaX MT        : https://github.com/IndoNLP/nusax/tree/main/datasets/mt
 - NusaTranslation : https://github.com/IndoNLP/nusa-writes/tree/main/data
+
+Pembagian Tugas:
+Edward Christian Imanuel Tambunan (240712822): Menentukan topik, membuat rancangan model fine tuning, membuat notebook, dan rancangan eksperimen untuk fine tuning.
+Samuel Viva Gracia (240712828): Membantu mengecek dan mereview model, serta membantu membuat code pdf
+Viriya Anatta Djasawibawa (240712836): Mencari referensi dataset yang digunakan, serta membantu memeriksa kualitas data.
+Rhiquelshen Charolim (240712846): Membantu hosting model di hugging face, serta membantu membuat code pdf
+Andreas Dwitara Sidabariba (240712850): Membantu mengerjakan notebook dan mengerjakan rancangan eksperimen

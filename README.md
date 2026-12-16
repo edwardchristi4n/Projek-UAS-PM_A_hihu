@@ -5,11 +5,11 @@ Projek UAS Pembelajaran Mendalam, Informatika UAJY, Gasal 2026/2027
 
 | Anggota | NPM | Peran |
 |---|---|---|
-| Edward Christian Imanuel Tambunan | 240712822 | (isi peran) |
-| Samuel Viva Gracia | 240712828 | (isi peran) |
-| Viriya Anatta Djasawibawa | 240712836 | (isi peran) |
-| Rhiquelshen Charolim | 240712846 | (isi peran) |
-| Andreas Dwitara Sidabariba | 240712850 | (isi peran) |
+| Edward Christian Imanuel Tambunan | 240712822 | Menentukan topik, membuat rancangan model fine tuning, membuat notebook, dan rancangan eksperimen untuk fine tuning. |
+| Samuel Viva Gracia | 240712828 | Membantu mengecek dan mereview model, serta membantu membuat code pdf |
+| Viriya Anatta Djasawibawa | 240712836 | Mencari referensi dataset yang digunakan, serta membantu memeriksa kualitas data. |
+| Rhiquelshen Charolim | 240712846 | Membantu hosting model di hugging face, serta membantu membuat code pdf |
+| Andreas Dwitara Sidabariba | 240712850 | Membantu mengerjakan notebook dan mengerjakan rancangan eksperimen |
 
 🔗 **Demo Streamlit:** https://projek-uas-pm-a-hihu.streamlit.app/
 💻 **Repository:** https://github.com/edwardchristi4n/Projek-UAS-PM_A_hihu

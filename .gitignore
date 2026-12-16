@@ -11,3 +11,7 @@ models/model_merged/
 # Log dan arsip lokal
 hasil_run_notebook/ollama.log
 _arsip_lama/
+
+# File sistem Windows
+desktop.ini
+Thumbs.db

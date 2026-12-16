@@ -5,8 +5,8 @@ Anggota  : Edward Christian Imanuel Tambunan (240712822), Samuel Viva Gracia (24
            Viriya Anatta Djasawibawa (240712836), Rhiquelshen Charolim (240712846),
            Andreas Dwitara Sidabariba (240712850)
 
-Link GitHub          : https://github.com/edwardchristi4n/Projek_UAS_PM_A_hihu
-Link Dataset         : https://github.com/edwardchristi4n/Projek_UAS_PM_A_hihu/blob/main/dataset/dataset_jawa_indonesia.json
+Link GitHub          : https://github.com/edwardchristi4n/Projek-UAS-PM_A_hihu
+Link Dataset         : https://github.com/edwardchristi4n/Projek-UAS-PM_A_hihu/blob/main/dataset/dataset_jawa_indonesia.json
 Link Streamlit Cloud : https://projek-uas-pm-a-hihu.streamlit.app/
 Link Model (HF Hub)  : https://huggingface.co/gallienKrugger/qwen3-0.6b-jawa-indonesia
 

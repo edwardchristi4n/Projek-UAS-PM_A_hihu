@@ -12,9 +12,9 @@ Projek UAS Pembelajaran Mendalam, Informatika UAJY, Gasal 2026/2027
 | Andreas Dwitara Sidabariba | 240712850 | (isi peran) |
 
 🔗 **Demo Streamlit:** https://projek-uas-pm-a-hihu.streamlit.app/
-💻 **Repository:** https://github.com/edwardchristi4n/Projek_UAS_PM_A_hihu
+💻 **Repository:** https://github.com/edwardchristi4n/Projek-UAS-PM_A_hihu
 🤗 **Model:** https://huggingface.co/gallienKrugger/qwen3-0.6b-jawa-indonesia
-📄 **Dataset:** [`dataset/dataset_jawa_indonesia.json`](dataset/dataset_jawa_indonesia.json) (link raw: https://raw.githubusercontent.com/edwardchristi4n/Projek_UAS_PM_A_hihu/main/dataset/dataset_jawa_indonesia.json)
+📄 **Dataset:** [`dataset/dataset_jawa_indonesia.json`](dataset/dataset_jawa_indonesia.json) (link raw: https://raw.githubusercontent.com/edwardchristi4n/Projek-UAS-PM_A_hihu/main/dataset/dataset_jawa_indonesia.json)
 
 ## Deskripsi
 
@@ -31,7 +31,7 @@ Selain menerjemahkan, model dilatih untuk:
 ## Struktur repository
 
 ```
-Projek_UAS_PM_A_hihu/
+Projek-UAS-PM_A_hihu/
 ├── dataset/
 │   ├── raw/                         # NusaX MT (train/valid/test.csv) + NusaTranslation MT Jawa (nusatranslation_jav_*.csv)
 │   ├── split/                       # split_train.json, split_val.json, split_test.json
@@ -205,18 +205,19 @@ Pemuatan pertama butuh beberapa menit karena model diunduh dari Hugging Face Hub
 
 ## Skenario pengujian
 
-Tujuh skenario dijalankan otomatis di Bagian 7 notebook (transkrip: `hasil_run_notebook/hasil_skenario_chat_Hihu.json`)
+Skenario berikut dijalankan otomatis di Bagian 7 notebook (transkrip: `hasil_run_notebook/hasil_skenario_chat_Hihu.json`)
 dan diuji ulang di aplikasi Streamlit (screenshot).
 
 | No | Skenario | Pesan | Hasil di notebook | Screenshot |
 |---|---|---|---|---|
-| 1 | Jawa ke Indonesia, lalu multi turn | Terjemahkan ke bahasa Indonesia: Aku arep tuku sega pecel ing pasar. → Sekarang kembalikan ke bahasa asalnya. | "Saya mau beli nasi pecel di pasar." → kembali ke kalimat Jawa aslinya | ![](screenshots/1.png) |
-| 2 | Indonesia ke Jawa, lalu kalimat baru | Terjemahkan ke bahasa Jawa: Pelayanan di restoran ini sangat ramah dan makanannya enak. → Kalau kalimat ini? Harganya juga murah. | "Pelayanan ing restoran iki ramah banget lan panganane enak." → "Regane uga murah." | ![](screenshots/2.png) |
-| 3 | Pertanyaan ambigu | Coba terjemahin dong, bisa? | Menolak dengan sopan dan menanyakan kalimatnya (belum meminta arah terjemahan) | ![](screenshots/3.png) |
-| 4 | Di luar cakupan | Siapa penemu bola lampu? | Menolak dengan sopan | ![](screenshots/4.png) |
-| 5 | Arah tidak disebut | Tolong terjemahkan kalimat ini: Panganan ing kene enak banget. | "Makanan di sini enak banget." | ![](screenshots/5.png) |
-| 6 | Di luar cakupan setelah terjemahan | Terjemahkan ke bahasa Jawa: Saya sudah makan tadi pagi. → Siapa penemu bola lampu? | "Aku wis mangan mau isuk." → tetap menolak | ![](screenshots/6.png) |
-| 7 | Kalimat sehari-hari (informal) | Terjemahkan ke bahasa Indonesia: awakdewe lan koe mukane sangar banget → Terjemahkan ke bahasa Jawa: Kami sedang mencari makan di pinggir jalan dekat kota Jogja. | "kita dan koa mukanya sangat sangar" (sebagian benar) → "Dhewe lagi golek pangan ing pinggir dalan cedhak kutha Jogja." | ![](screenshots/7.png) |
+| 1 | Jawa ke Indonesia | Terjemahkan ke bahasa Indonesia: Aku arep tuku sega pecel ing pasar. | "Saya mau beli nasi pecel di pasar." | [1](screenshots/1_Skenario%20Jawa_to_Indonesia.png) |
+| 2 | Indonesia ke Jawa | Terjemahkan ke bahasa Jawa: Pelayanan di restoran ini sangat ramah dan makanannya enak. | "Pelayanan ing restoran iki ramah banget lan panganane enak." (lanjutan "Kalau kalimat ini? Harganya juga murah." → "Regane uga murah.") | [2](screenshots/2_Skenario_Indonesia_to_Jawa.png) |
+| 3 | Multi turn | (setelah no 1) Sekarang kembalikan ke bahasa asalnya. | Kembali ke kalimat Jawa aslinya | [3](screenshots/3_Skenario_Multiturn_Reverse_Language.png) |
+| 4 | Pertanyaan ambigu | Coba terjemahin dong, bisa? | Menolak dengan sopan dan menanyakan kalimatnya (belum meminta arah terjemahan) | [4](screenshots/4_Pertanyaan_Ambigu.png) |
+| 5 | Di luar cakupan | Siapa penemu bola lampu? | Menolak dengan sopan | [5](screenshots/5_Diluar_Konteks.png) |
+| 6 | Arah tidak disebut | Tolong terjemahkan kalimat ini: Panganan ing kene enak banget. | "Makanan di sini enak banget." | [6](screenshots/6_Skenario_Indo_to_Jawa.png) |
+| 7 | Di luar cakupan setelah terjemahan | Terjemahkan ke bahasa Jawa: Saya sudah makan tadi pagi. → Siapa penemu bola lampu? | "Aku wis mangan mau isuk." → tetap menolak | [7](screenshots/7_Skenario_Multiturn_Diluarkonteks.png) |
+| 8 | Kalimat sehari-hari (informal) | Terjemahkan ke bahasa Indonesia: awakdewe lan koe mukane sangar banget | "kita dan koa mukanya sangat sangar" (sebagian benar) | [8](screenshots/8_Skenario_Informal.png) |
 
 ## Keterbatasan
 
